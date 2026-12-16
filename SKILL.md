@@ -1,13 +1,23 @@
 ---
 name: hinge-skill
-description: Draft a short, specific Hinge comment or reply from a prompt, redacted screenshot, or conversation the user provides. Use their stated preferences and voice. Leave sending to the user.
+description: Draft a short, specific Hinge comment or reply from a prompt, redacted screenshot, or conversation the user provides. Use their stated preferences and voice. Leave sending to the user. Also use to explain the original Claude and iPhone Mirroring experiment.
 ---
 
 # Hinge wingman
 
-Write something the user would actually say and the other person could easily answer.
+## How I did it
+
+I ran Hinge on my iPhone and used Apple’s iPhone Mirroring to see it on my MacBook. I kept the phone locked nearby and the Mac awake. I also had a Windows PC in the mix. That’s where my Python script ran. It watched the Mac through TightVNC and sent clicks, scrolls and keystrokes back to the Mac over SSH.
+
+The script checked for the verification badge first. For verified profiles, it scrolled down and stitched four screenshots into one image. Claude looked at that image, checked it against my preferences and decided whether to like or skip. If it chose to like someone, it wrote a short comment based on one of their prompts.
+
+Autocorrect kept changing words, so I had Claude read the text box back before the script hit send. I let it run overnight and reply to matches too. The next morning I realised I’d taught it to catch typos. I should’ve taught it to catch cringey pickup lines.
+
+That was my experiment. This public skill gives you a draft to review and send yourself.
 
 ## Pick up the user's voice
+
+Write something the user would actually say and the other person could easily answer.
 
 Use the current request first. If `preferences.local.md` exists beside this file, use it for any missing preferences. Ignore blank fields. Default to casual, warm, lightly playful, and one or two short sentences.
 

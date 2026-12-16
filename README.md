@@ -1,5 +1,7 @@
 # Hinge wingman
 
+[How I ran Hinge overnight with Claude, my iPhone and a MacBook](SKILL.md#how-i-did-it)
+
 A reusable [SKILL.md](SKILL.md) for Claude Code and Codex. Give it a Hinge prompt or a redacted exchange and get a short draft in your own voice.
 
 > **Prompt** · “I make a spreadsheet for every holiday.”
